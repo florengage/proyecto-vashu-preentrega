@@ -1,0 +1,725 @@
+//*******************************************************************************************************************************//
+//************************************** LIBRERIA DE VALIDACION DE DATOS *******************************************//
+//*******************************************************************************************************************************//
+
+//*******************************************************************************************************************************//
+//************************************** FUNCIONES DE VALIDACION FECHA *******************************************//
+//*******************************************************************************************************************************//
+
+// function chkFecha (anioField, mesField, diaField, s, vacioSi)
+//	Verifica que los valores de anioField.value, mesField.value, y diaField.value
+// 	formen una fecha validar en caso contrario le avisa al usuario que campo es incorrecto
+
+// function chkAnio (theField, s, vacioSi)
+// 	chequea que el string theField.value
+// 	no este vacío y sea un anio valido.
+
+// function chkMes (theField, s, vacioSi)
+// 	chequea que el string theField.value
+// 	no este vacío y sea un mes valido.
+
+// function chkDia (theField, s, vacioSi)
+// 	chequea que el string theField.value
+// 	no este vacío y sea un día valido.
+
+
+// function isAnio (theField)
+// 	isAnio devuelve true si el string s es un anio de 2 o 4 digitos
+// 	comprendido entre los rangos liAnio2, lsAnio2, liAnio4, lsAnio4.
+
+// function isMes (s)
+// 	isMes devuelve true si el string s es un numero
+// 	comprendido dentro del rango [1..12].
+
+// function isDia (s)
+// 	isDia devuelve true si el string s es un numero
+// 	comprendido dentro del rango [1..31].
+
+// function diasEnFebrero (Anio){
+// 	Recibe un INTEGER como número de año y
+// 	Devuelve el número días del mes de Febrero
+
+// function isFecha (theFieldAnio, mes, dia)
+// 	isDia devuelve true si dia, mes, anio forman una fecha validar
+
+
+//*******************************************************************************************************************************//
+//************************************** FUNCIONES GENERICAS **********************************************************//
+//*******************************************************************************************************************************//
+
+// function chkLen(theField, c, n)
+// 	chequea que la longitud de la variable sea menor o igual a n
+
+// function promptEntry (s)
+// 	Escribe en la bara de estado que se ingrese el campo s.
+
+// function setFoco (theField)
+// 	Cambia el foco al campo y retorna true.
+
+//  function warnEmpty (theField, s)
+// 	Notifica al usuario que el campo theField esta vacío.
+// 	el String s contiene el nombre del campo.
+// 	devuelve el foco al campo y retorna false.
+
+// function warnInvalid (theField, s1, s2)
+// 	Notifica al usuario que el campo theField es invalido.
+// 	el String s contiene el nombre del campo.
+// 	devuelve el foco al campo y retorna false.
+
+// function isEmpty(s)
+// 	chequea si el string s esta vacío.
+
+// function isWhitespace (s)
+// 	Returns true si el string s esta vacío o es whitespace.
+
+// function chkString (theField, s, vacioSi)
+// 	Chequea que el string theField.value
+// 	no sea vacío ni whitespace.
+
+// function isAlfabetico (s)
+// 	Devuelve true si todos los caracteres del string s
+// 	se encuentran dentro del rango (A .. Z, a..z).
+
+// function chkAlfabetico (theField, s, vacioSi)
+// 	Cehquea el campo theField sea alfabetico
+// 	y avisa al usuario si esta vacío o es invalido.
+
+// function isNumerico (s)
+// 	Devuelve true si todos los caracteres del string s
+// 	son numericos.
+
+
+// function chkNumerico (theField, s, vacioSi)
+//	Chequea que el campo theField sea numerico
+// 	y avisa al usuario si esta vacío o es invalido.
+
+// function isAlfaNumerico (s)
+//	Devuelve true si todos los caracteres del string s
+// 	son alfanumericos.
+
+// function chkAlfaNumerico (theField, s, vacioSi)
+// 	Chequea que el campo theField sea numerico
+// 	y avisa al usuario si esta vacío o es invalido.
+
+// function chkComboBox (theField, s, vacioSi)
+// 	Devuelve true si el string s es un entero
+// 	comprendido dentro del rango [a..b] inclusive.
+
+//	function isRangoNumerico (s, a, b)
+
+// function validarComboBox (theField, s)
+// 	Obtiene el valor chequeado de un radio button.
+
+//	function obtieneComboBoxValue_2 (radio, s)
+
+// function obtieneRadioButtonValue (radio, s)
+// 	Obtiene el valor chequeado de un radio button.
+
+// function validarRadioButton (radio, s)
+// 	Obtiene el valor chequeado de un radio button.
+
+
+// function validarRadioButtonOtro (radio, s, theFieldOtro)
+// 	Obtiene el valor chequeado de un radio button.
+
+// function calcularDV(cod)
+// 	Devuelve el digito verificador del numero COD
+// 	validar que el digito verificador ingresado theFieldDv sea el correspondiente al
+// 	digito verificador del numero theFieldNro.
+
+// function validarDV(theFieldNro, theFieldDv)
+//	 Devuelve true si el número de cuit es correcto
+
+// function calcularCuit(Cuit)
+// 	Si (theField==Cuit/Cuil) validar que el número de cuit/cuil sea correcto
+// 	sino validar que theFieldNro contenga solo numeros
+
+// function validarDocumento(theField, theFieldNro, vacioSi)
+
+//  function fnOpcion(op)
+
+//*******************************************************************************************************************************//
+//*******************************************************************************************************************************//
+//*******************************************************************************************************************************//
+
+
+
+
+// Variables globales
+
+var ObligatorioSi = false
+var ObligatorioNo = true
+
+var pPromptIngreso = "Por favor ingrese "
+
+//var mPrefijo = "No ha Ingresado un valor en el campo "
+//var mSufijo = "  Este es un campo obligatorio."
+var mPrefijo = "El campo "
+var mSufijo = " es obligatorio, ingrese un valor!."
+
+// variables de fecha
+
+var iDia = "Debe ingresar un número de día valido"
+var iMes = "Debe ingresar un número de mes valido"
+var iAnio = "Debe ingresar un número de año valido"
+var iFechaPrefijo = "El día, mes y anio para el campo "
+var iFechaSufijo = " no forman una fecha valida!"
+
+var lsAA;
+Hoy = new Date();
+lsAA = Hoy.getFullYear();
+var liAnio2 = 0;
+var lsAnio2 = 99;
+var liAnio4 = 1900;
+var lsAnio4 = 2100;
+
+var diasInMes = new Array(31,29,31,30,31,30,31,31,30,31,30,31);
+
+//************************************** FUNCIONES DE VALIDACION FECHA *****************************
+
+// isAnio devuelve true si el string s es un anio de 2 o 4 digitos
+// comprendido entre los rangos liAnio2, lsAnio2, liAnio4, lsAnio4.
+function isAnio (theField){
+       if ((theField.value.length != 2)&&(theField.value.length != 4))return false;
+       if (theField.value.length == 2)theField.value = 20 + theField.value;
+       return (isRangoNumerico (theField.value, liAnio4, lsAA + 20));
+}
+
+
+
+
+// isMes devuelve true si el string s es un numero
+// comprendido dentro del rango [1..12].
+function isMes (s){
+    return (isEmpty(s) || isRangoNumerico (s, 1, 12));
+}
+
+
+// isDia devuelve true si el string s es un numero
+// comprendido dentro del rango [1..31].
+function isDia (s){
+    return (isEmpty(s) || isRangoNumerico (s, 1, 31));
+}
+
+
+
+// Recibe un INTEGER como número de año y
+// Devuelve el número días del mes de Febrero
+function diasEnFebrero (Anio){
+    return (((Anio % 4 == 0) && ( (!(Anio % 100 == 0)) || (Anio % 400 == 0) ) ) ? 29 : 28 );
+}
+
+
+// chequea que el string theField.value
+// no este vacío y sea un anio valido.
+function chkAnio (theField, s, vacioSi){
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return (warnEmpty (theField, s));
+       }
+    if (!isAnio(theField))
+       return warnInvalid (theField, iAnio, s);
+    else return true;
+}
+
+
+// chequea que el string theField.value
+// no este vacío y sea un mes valido.
+function chkMes (theField, s, vacioSi){
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return (warnEmpty (theField, s));
+       }
+    if (!isMes(theField.value))
+       return warnInvalid (theField, iMes, s);
+    else return true;
+}
+
+
+// chequea que el string theField.value
+// no este vacío y sea un día valido.
+function chkDia (theField, s, vacioSi){
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return (warnEmpty (theField, s));
+       }
+    if (!isDia(theField.value))
+       return (warnInvalid (theField, iDia, s));
+    else return true;
+}
+
+// isFecha devuelve true si dia, mes, anio forman una fecha validar
+function isFecha (theFieldAnio, mes, dia){
+    if (! (isAnio(theFieldAnio, false) && isMes(mes, false) && isDia(dia, false))) return false;
+
+    var intAnio = parseInt(theFieldAnio.value,10);
+    var intMes = parseInt(mes,10);
+    var intDia = parseInt(dia,10);
+    if (intDia > diasInMes[intMes-1]) return false;
+    if ((intMes == 2) && (intDia > diasEnFebrero(intAnio))) return false;
+
+    return true;
+}
+
+
+// Verifica que los valores de anioField.value, mesField.value, y diaField.value
+// formen una fecha validar en caso contrario le avisa al usuario que campo es incorrecto
+function chkFecha (anioField, mesField, diaField, s, vacioSi){
+    if (isEmpty(anioField.value) || isEmpty(mesField.value) || isEmpty(diaField.value)){
+       if (vacioSi == true) return true;
+       else return (warnEmpty (diaField, s));
+       }
+    if (!isAnio(anioField))      return warnInvalid (anioField, iAnio, s);
+    if (!isMes(mesField.value))  return warnInvalid (mesField, iMes, s);
+    if (!isDia(diaField.value))  return warnInvalid (diaField, iDia, s);
+    if (isFecha (anioField, mesField.value, diaField.value)){
+       return true;
+       }
+    else {
+       warnInvalid (diaField, 'Los valores de día, mes, año no son validos ', s);
+    }
+    return false;
+}
+
+
+//************************************** FUNCIONES GENERICAS *****************************
+
+
+// chequea que la longitud de la variable sea menor o igual a n
+function chkLen(theField, c, n){
+   var s = theField.value;
+   return ((s.length >= n+1) ? warnInvalid(theField, 'Se ha excedido de la longitud máxima', c) : true);
+}
+
+// Escribe en la bara de estado que se ingrese el campo s.
+function promptEntry (s){
+   window.status = pPromptIngreso + s;
+}
+
+// Cambia el foco al campo y retorna true.
+function setFoco (theField){
+   theField.focus();
+   return true;
+}
+
+
+// Notifica al usuario que el campo theField esta vacío.
+// el String s contiene el nombre del campo.
+// devuelve el foco al campo y retorna false.
+function warnEmpty (theField, s){
+   theField.focus();
+   alert(mPrefijo + s + mSufijo);
+   return false;
+}
+
+
+// Notifica al usuario que el campo theField es invalido.
+// el String s contiene el nombre del campo.
+// devuelve el foco al campo y retorna false.
+function warnInvalid (theField, s1, s2){
+   alert(s1+' en el campo '+s2+'!');
+   theField.focus();
+   theField.select();
+   return false;
+}
+
+
+// chequea si el string s esta vacío.
+function isEmpty(s){
+   return ((s == null) || (s.length == 0));
+}
+
+
+// Returns true si el string s esta vacío o es whitespace.
+function isWhitespace (s){
+    var reWhitespace = /^\s+$/
+    return (isEmpty(s) || (!s.search(reWhitespace)));
+}
+
+
+// Chequea que el string theField.value
+// no sea vacío ni whitespace.
+function chkString (theField, s, vacioSi){
+
+    if ((vacioSi == true) && (isEmpty(theField.value))) return true;
+    if (isWhitespace(theField.value))
+       return warnEmpty (theField, s);
+    else return true;
+}
+
+
+// Devuelve true si todos los caracteres del string s
+// se encuentran dentro del rango (A .. Z, a..z).
+function isAlfabetico (s){
+    var reAlfabetico = /^[a-zA-Z]+$/
+
+    return (isEmpty(s) || (!s.search(reAlfabetico)));
+}
+
+
+// Cehquea el campo theField sea alfabetico
+// y avisa al usuario si esta vacío o es invalido.
+function chkAlfabetico (theField, s, vacioSi){
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    if (!isAlfabetico(theField.value))
+       return warnInvalid (theField, 'Debe ingresar solo letras', s);
+    else return true;
+}
+
+
+// Devuelve true si todos los caracteres del string s
+// son numericos.
+function isNumerico (s){
+    var reNumerico = /^\d+$/
+
+    return (isEmpty(s) || (!s.search(reNumerico)));
+}
+
+
+// Chequea que el campo theField sea numerico
+// y avisa al usuario si esta vacío o es invalido.
+function chkNumerico (theField, s, vacioSi){
+
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    if (!isNumerico(theField.value))
+       return warnInvalid (theField, 'Debe ingresar solo números', s);
+    else return true;
+}
+
+
+// devuelve true si es numerico real
+function isReal (s){
+    var reFloat = /^((\d+(\.\d*)?)|((\d*\.)?\d+))$/
+
+    return (isEmpty(s) || (!s.search(reFloat)));
+}
+
+
+// devuelve true si es numerico real
+  function isFloat2(x) {
+
+
+     var numbers=".0123456789";
+     //var x=theField.value;
+    // is x a String or a character?
+    if(x.length>1) {
+      // remove negative sign
+      x=Math.abs(x)+"";
+      for(j=0;j<x.length;j++) {
+        // call isNumeric recursively for each character
+        number=isFloat(x.substring(j,j+1));
+        if(!number) return number;
+      }
+      return number;
+    }
+    else {
+      // if x is number return true
+      if(numbers.indexOf(x)>=0) return true;
+      return false;
+    }
+  }
+
+
+// Chequea que el campo sea numerico real
+//// y avisa al usuario si esta vacío o es invalido.
+
+function chkReal (theField, s, vacioSi){
+   alert ('s='+ s);
+   alert ('f='+ theField);
+   alert ('v='+ theField.value);
+
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    if (!isReal(theField.value))
+       return warnInvalid (theField, 'Debe ingresar solo números reales', s);
+    else return true;
+}
+
+
+
+// Devuelve true si todos los caracteres del string s
+// son alfanumericos.
+function isAlfaNumerico (s){
+    var reAlfaNumerico = /^[a-zA-Z0-9áéíóúñÑüÜ&º@.\s]+$/
+
+    return (isEmpty(s) || (!s.search(reAlfaNumerico)));
+}
+
+// Chequea que el campo theField sea numerico
+// y avisa al usuario si esta vacío o es invalido.
+function chkAlfaNumerico (theField, s, vacioSi){
+    //alert ('campo=' + s + '  theField=' + theField);
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    return (isAlfaNumerico(theField.value) || warnInvalid (theField, 'Debe ingresar solo números y/o letras', s));
+
+}
+
+
+function chkComboBox (theField, s, vacioSi){
+//alert ('s=' + s);
+//alert ('theField.selectedIndex=' + theField.selectedIndex);
+//alert ('theField.value=' + theField.value );
+    if (theField.selectedIndex == 0){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    return (true);
+
+}
+
+
+// Devuelve true si el string s es un entero
+// comprendido dentro del rango [a..b] inclusive.
+function isRangoNumerico (s, a, b){
+    if (isEmpty(s))return true;
+    if (!isNumerico(s, false))return false;
+    var num = parseInt (s,10);
+    return ((num >= a) && (num <= b));
+}
+
+
+
+// Obtiene el valor chequeado de un radio button.
+function validarComboBox (theField, s){
+    //alert ('value='+theField.value);
+   // alert ('selected='+theField.selected);
+
+
+   return (chkAlfaNumerico (theField, s, ObligatorioSi));
+   return false;
+
+}
+
+function obtieneComboBoxValue_2 (radio, s){
+
+    //alert (radio.value);
+    if (radio.selected)alert ('selected');
+    else alert(radio) ;
+    alert (radio.selected);
+
+    for (var i = 0; i < radio.length; i++){
+    alert ('='+radio[i].value)
+        if (radio[i].selected)break;
+        }
+    if (i == radio.length){
+       alert(mPrefijo + s + mSufijo);
+       return false;
+       }
+    else return radio[i].value;
+}
+
+
+// Obtiene el valor chequeado de un radio button.
+function obtieneRadioButtonValue (radio, s){
+    for (var i = 0; i < radio.length; i++){
+        if (radio[i].checked)break;
+        }
+    if (i == radio.length){
+       alert(mPrefijo + s + mSufijo);
+       return false;
+       }
+    else return radio[i].value;
+}
+
+// Obtiene el valor chequeado de un radio button.
+function validarRadioButton (radio, s){
+    for (var i = 0; i < radio.length; i++){
+        if (radio[i].checked)break;
+        }
+    if (i == radio.length){
+       alert(mPrefijo + s + mSufijo);
+       return false;
+       }
+    else return radio[i].value;
+}
+
+
+// Obtiene el valor chequeado de un radio button.
+function validarRadioButtonOtro (radio, s, theFieldOtro){
+    for (var i = 0; i < radio.length; i++){
+        if (radio[i].checked)break;
+	}
+    if (i == (radio.length - 1) && isEmpty(theFieldOtro.value))return (warnEmpty(theFieldOtro, 'Otro'));
+    if (i < (radio.length - 1) && !isEmpty(theFieldOtro.value))return (warnInvalid (theFieldOtro, 'Debe seleccionar OTRO para ingresar el nuevo valor', s));
+    if (i == radio.length){
+       alert(mPrefijo + s + mSufijo);
+       return false;
+       }
+    else return radio[i].value;
+}
+
+
+
+
+// Devuelve el digito verificador del numero COD
+function calcularDV(cod){
+
+    var s = null;
+    var sNro = 0;
+
+    s = String(cod);
+
+    i = 10 - s.length;
+    for (j = 0 ; j < i ; j++) s = "0" + s;
+    sNro = sNro + s.substr(9, 1) * 2;
+    sNro = sNro + s.substr(8, 1) * 3;
+    sNro = sNro + s.substr(7, 1) * 4;
+    sNro = sNro + s.substr(6, 1) * 5;
+    sNro = sNro + s.substr(5, 1) * 6;
+    sNro = sNro + s.substr(4, 1) * 7;
+    sNro = sNro + s.substr(3, 1) * 2;
+    sNro = sNro + s.substr(2, 1) * 3;
+    sNro = sNro + s.substr(1, 1) * 4;
+    sNro = sNro + s.substr(0, 1) * 5;
+
+    sNro = sNro % 11;
+    rdo = ((11 - sNro) % 11);
+//    alert ('rdo='+rdo);
+    return rdo
+}
+
+// validar que el digito verificador ingresado theFieldDv sea el correspondiente al
+// digito verificador del numero theFieldNro.
+function validarDV(theFieldNro, theFieldDv){
+    if (theFieldDv.value != calcularDV(theFieldNro.value))
+       return (warnInvalid (theFieldDv, 'El valor es incorrecto', 'dígito verificador'));
+    else return true;
+}
+
+// Devuelve true si el número de cuit es correcto
+function calcularCuit(Cuit){
+//alert ('c ' + Cuit);
+    if (isNumerico(Cuit) && (Cuit.length == 11)){
+       var a1 = parseInt(Cuit.substr(0, 1),10);
+       var a2 = parseInt(Cuit.substr(1, 1),10);
+       var a3 = parseInt(Cuit.substr(2, 1),10);
+       var a4 = parseInt(Cuit.substr(3, 1),10);
+       var a5 = parseInt(Cuit.substr(4, 1),10);
+       var a6 = parseInt(Cuit.substr(5, 1),10);
+       var a7 = parseInt(Cuit.substr(6, 1),10);
+       var a8 = parseInt(Cuit.substr(7, 1),10);
+       var a9 = parseInt(Cuit.substr(8, 1),10);
+       var a10 = parseInt(Cuit.substr(9, 1),10);
+       var a11 = parseInt(Cuit.substr(10, 1),10);
+       var acum = a1 * 5 + a2 * 4 + a3 * 3 + a4 * 2 + a5 * 7 + a6 * 6 + a7 * 5 + a8 * 4 + a9 * 3 + a10 * 2;
+       var acum2 = parseInt((acum / 11),10)
+       var resto = acum % 11;
+       var veo = 11 - resto;
+       if (veo > 9 )a11 = 0;
+       else         a11 = veo;
+ //      alert (a11);
+ //      alert (Cuit.substr(10, 1));
+ //      alert (parseInt(Cuit.substr(10, 1) != a11));
+ //      alert ((parseInt(Cuit.substr(10, 1) != a11)),10)
+       //return (!(parseInt((Cuit.substr(10, 1)) != a11)),10);
+       //return (!(parseInt(Cuit.substr(10, 1),10) != a11));
+       return ((parseInt(Cuit.substr(10, 1),10) == a11));
+       }
+    else return false;
+}
+
+function validarCuit(theField,theField_nro,theField_dv, s, vacioSi){
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return (warnEmpty (theField, s));
+       }
+       //return ((s.length >= n+1) ? warnInvalid(theField, 'Se ha excedido de la longitud máxima', c) : true);
+       if (calcularCuit(theField.value + theField_nro.value + theField_dv.value) == false){
+ //            alert ('falso');
+       return warnInvalid (theField_dv, 'El digito verificador es incorrecto', s)
+
+	   }
+       else {
+//alert ('verd');
+           return true;
+
+       }
+
+//       return (calcularCuit(theField.value + theField_nro.value + theField_dv.value) ? warnInvalid (theField, 'El valor es incorrecto', s) : true);
+
+}
+
+// Si (theField==Cuit/Cuil) validar que el número de cuit/cuil sea correcto
+// sino validar que theFieldNro contenga solo numeros
+function validarDocumento(theField, theFieldNro, vacioSi){
+    if (isEmpty(theFieldNro.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theFieldNro, theField.value);
+       }
+    if ((theField.value == 'Cuit')||(theField.value == 'Cuil')){
+       return (calcularCuit(theFieldNro.value) || warnInvalid (theFieldNro, 'El valor es incorrecto', theField.value));
+       }
+    else{
+       if (!isNumerico(theFieldNro.value))
+          return warnInvalid (theFieldNro, 'Debe ingresar solo números', theField.value);
+       else return true;
+       }
+
+}
+
+ function fnOpcion(op) {
+if (op == 2) {
+   self.close();
+   }
+if (op == 3) {
+   javascript:history.back();
+   }
+if (op == 4) {
+   setTimeout("self.close()",3000);
+   }
+}
+
+
+
+
+function validarEmail(valor) {
+  if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(valor)){
+    alert("La dirección de email " + valor + " es correcta.") 
+    return (true)
+  } else {
+    alert("La dirección de email es incorrecta.");
+    return (false);
+  }
+}
+
+
+// Devuelve true si el formato corresponde a una dirección válida
+function isEmail (s){
+    var reEmail = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/
+    return (isEmpty(s) || (!s.search(reEmail)));
+}
+
+
+// Chequea que el campo theField sea una dirección de Email válida
+// y avisa al usuario si esta vacío o es invalido.
+function chkEmail (theField, s, vacioSi){
+
+    if (isEmpty(theField.value)){
+       if (vacioSi == true) return true;
+       else return warnEmpty (theField, s);
+       }
+    if (!isEmail(theField.value))
+       return warnInvalid (theField, 'Debe ingresar una dirección de Email válida', s);
+    else return true;
+}
+
+
+//chequea que el campo theField tenga la cantidad de caracteres que se indica en v
+function chkCaracterescant(theField, s, v){
+    //alert ("entra");
+    if (v!=(theField.value.length))
+       return warnInvalid (theField, s +  ' debe contener '+ v + 'caracteres ' ,''  );
+    else return true;
+}
+

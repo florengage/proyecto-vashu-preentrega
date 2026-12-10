@@ -1,14 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | vashu – Ropa y accesorios anime</title>
+    <meta name="description" content="Remeras, buzos, camperas y accesorios inspirados en el anime, manga y cultura geek. Mirá el catálogo de vashu y comprá online.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121c2e">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Catálogo | vashu">
+    <meta property="og:description" content="Prendas y accesorios inspirados en el anime, manga y cultura geek.">
+    <meta property="og:image" content="./images/logo.jpeg">
+    <meta property="og:locale" content="es_AR">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="carrito.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <title>vashu</title>
 </head>
 <body>
-<div>
+<div id="inicio">
     <div class="barra-sup">
         <div class="barra-sup-izq">
             <span><i class="fa-brands fa-whatsapp"></i> +54 2323 111111</span>
@@ -16,17 +25,18 @@
             <a href="https://www.facebook.com/vashu"><i class="fa-brands fa-facebook-f"></i></a>
         </div>
     </div>
-<header>
-    <nav class="navegacion-principal">
-        <ul class="menu">
-            <li><a href="index.html">INICIO</a></li>
-            <li><a href="catalogo.html">CATÁLOGO</a></li>
-            <li><a href="contacto.html">CONTACTO</a></li>
-        </ul>
-    </nav>
-</header>
- <main>
-        <section class="catalogo">
+    <header>
+        <nav class="navegacion-principal">
+            <ul class="menu">
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#catalogo">CATÁLOGO</a></li>
+                <li><a href="#contacto">CONTACTO</a></li>
+                <li><a href="#carrito">CARRITO<span id="contador-carrito" class="contador" hidden>0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="catalogo" id="catalogo">
             <div class="catalogo-encabezado">
                 <h1 class="catalogo-titulo">Catálogo</h1>
                 <p class="catalogo-subtitulo">Prendas y accesorios inspirados en el anime.</p>
@@ -39,93 +49,10 @@
                 <button class="filtro" type="button">Accesorios</button>
             </div>
 
-            <div class="catalogo-grid">
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/remera_1.jfif" alt="remera kitsune">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Remeras</p>
-                        <h3 class="producto-nombre">Remera Kitsune</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$18.500</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/buzo_1.jfif" alt="buzo ronin">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Buzos</p>
-                        <h3 class="producto-nombre">Buzo Rōnin</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$42.000</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/gorra_1.png" alt="gorra tsuki">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Accesorios</p>
-                        <h3 class="producto-nombre">Gorra Tsuki</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$12.900</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/campera_1.jfif" alt="campera haori">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Buzos</p>
-                        <h3 class="producto-nombre">Campera Haori</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$55.000</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/monedero_1.jfif" alt="monedero gibli">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Accesorios</p>
-                        <h3 class="producto-nombre">monedero gibli</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$9.800</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="producto-card">
-                    <div class="producto-imagen">
-                        <img src="./imagenes/remera_2.jfif" alt="remera kumo">
-                    </div>
-                    <div class="producto-info">
-                        <p class="producto-categoria">Remeras</p>
-                        <h3 class="producto-nombre">Remera Kumo</h3>
-                        <div class="producto-pie">
-                            <span class="producto-precio">$18.500</span>
-                            <a href="contacto.html" class="producto-boton">Consultar</a>
-                        </div>
-                    </div>
-                </article>
-
+            <div id="productos-container" class="catalogo-grid">
+                <p class="catalogo-estado">Cargando productos...</p>
             </div>
+
             <section class="reseñas">
                 <h2 class="reseñas-titulo">Reseñas de clientes</h2>
                 <div class="reseñas-grid">
@@ -143,36 +70,53 @@
                     </article>
                 </div>
             </section>
-        
         </section>
-  <section class="contacto">
-    <h2>Ponte en contacto con nosotros</h2>
-      <form class="formulario" action="https://formspree.io/f/xrpzrybd" method="POST">
-  
-        <input type="text" name="nombre" placeholder="Tu Nombre completo" required>
-        <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
-        <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp">
-  
-        <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
-  
-        <button type="submit" class="btn-form">ENVIAR MENSAJE</button>
-      </form>
-  </section>
+
+        <section class="carrito" id="carrito">
+            <div class="catalogo-encabezado">
+                <h2 class="catalogo-titulo">Carrito</h2>
+                <p class="catalogo-subtitulo">Revisá tus productos antes de finalizar.</p>
+            </div>
+
+            <ul id="lista-carrito" class="carrito-lista"></ul>
+
+            <p id="carrito-vacio" class="carrito-vacio" hidden>Tu carrito está vacío. <a href="#catalogo">Ver el catálogo</a></p>
+
+            <div id="carrito-resumen" class="carrito-resumen" hidden>
+                <button type="button" id="vaciar-carrito" class="item-eliminar">Vaciar carrito</button>
+                <span>Total</span>
+                <strong id="total-carrito">$0</strong>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <h2>Ponte en contacto con nosotros</h2>
+            <form class="formulario" action="https://formspree.io/f/xrpzrybd" method="POST">
+                <input type="text" name="nombre" placeholder="Tu Nombre completo" required>
+                <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp">
+                <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                <button type="submit" class="btn-form">ENVIAR MENSAJE</button>
+            </form>
+        </section>
     </main>
 
- <footer>
-    <div class="contenedor-footer">
-          <img src="./images/logo.jpeg" alt="vashu" class="footer-logo-img">
-        <p class="descripcion-footer">
-            vashu es un pequeño emprendimiento dedicado a ofrecer prendas y accesorios de moda con un 
-            estilo centrado en la cultura geek, tanto anime, manga, videojuegos y musica. 
-        </p>
-        <div class="social-footer">
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <footer>
+        <div class="contenedor-footer">
+            <img src="./images/logo.jpeg" alt="vashu" class="footer-logo-img">
+            <p class="descripcion-footer">
+                vashu es un pequeño emprendimiento dedicado a ofrecer prendas y accesorios de moda con un
+                estilo centrado en la cultura geek, tanto anime, manga, videojuegos y musica.
+            </p>
+            <div class="social-footer">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
         </div>
-    </div>
- </footer>
+    </footer>
+</div>
+<a href="#inicio" id="volver-arriba" class="volver-arriba" aria-label="Volver arriba" hidden><i class="fa-solid fa-arrow-up"></i></a>
+<script src="script.js"></script>
 </body>
 </html>

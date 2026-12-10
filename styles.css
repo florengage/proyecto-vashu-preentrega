@@ -570,9 +570,195 @@ footer {
     border-color: var(--oro);
     color: var(--oro-claro);
 }
+
+.btn-agregar {
+    padding: 0.55rem 1.3rem;
+    font-family: var(--fuente-titulo);
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    color: var(--indigo-profundo);
+    background-color: var(--oro);
+    border: 1px solid var(--oro);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.15s ease;
+}
+
+.btn-agregar:hover,
+.btn-agregar:focus-visible {
+    color: var(--washi);
+    background-color: var(--sello);
+    border-color: var(--sello);
+}
+
+.btn-agregar:active {
+    transform: scale(0.96);
+}
  
 @media (max-width: 640px) {
     .contacto:has(.formulario) {
         padding: 2rem 1.2rem;
+    }
+}
+.volver-arriba {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    color: var(--oro-claro);
+    background-color: var(--indigo-profundo);
+    border: 1px solid var(--oro);
+    border-radius: 50%;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.volver-arriba:hover,
+.volver-arriba:focus-visible {
+    color: var(--washi);
+    background-color: var(--sello);
+    border-color: var(--sello);
+}
+
+[hidden] { display: none !important; }
+
+/* contador en el menú */
+.contador {
+    display: inline-block;
+    min-width: 1.3rem;
+    margin-left: 0.5rem;
+    font-family: var(--fuente-texto);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.3rem;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--washi);
+    background-color: var(--sello);
+    border-radius: 999px;
+}
+
+.catalogo-estado {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--washi-suave);
+}
+
+/* pagina del carrito */
+.carrito-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style: none;
+}
+
+.item-carrito {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    padding: 1.1rem 1.4rem;
+    background-color: var(--indigo-profundo);
+    border: 1px solid rgba(176, 141, 87, 0.35);
+    border-left: 3px solid var(--oro);
+}
+
+.item-info { flex: 1 1 200px; }
+
+.item-nombre {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.item-precio {
+    font-size: 0.85rem;
+    color: var(--washi-suave);
+}
+
+.item-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.cant-btn,
+.item-eliminar {
+    font-family: var(--fuente-texto);
+    color: var(--washi);
+    background: transparent;
+    border: 1px solid var(--oro);
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.cant-btn {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.item-eliminar {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+}
+
+.cant-btn:hover,
+.cant-btn:focus-visible,
+.item-eliminar:hover,
+.item-eliminar:focus-visible {
+    background-color: var(--sello);
+    border-color: var(--sello);
+}
+
+.item-subtotal {
+    min-width: 6.5rem;
+    text-align: right;
+    font-family: var(--fuente-titulo);
+    font-size: 1.1rem;
+    color: var(--oro-claro);
+}
+
+.carrito-resumen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 3px double var(--oro);
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+}
+
+#total-carrito { color: var(--oro-claro); }
+
+.carrito-vacio {
+    text-align: center;
+    color: var(--washi-suave);
+}
+
+.carrito-vacio a {
+    color: var(--oro-claro);
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .item-carrito { padding: 1rem; }
+    .item-subtotal { text-align: left; }
+    .carrito-resumen { justify-content: space-between; }
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 640px) {
+    .volver-arriba {
+        right: 1rem;
+        bottom: 1rem;
     }
 }

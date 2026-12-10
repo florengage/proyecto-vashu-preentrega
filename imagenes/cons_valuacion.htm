@@ -1,0 +1,695 @@
+
+<!-- saved from url=(0066)https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" language="JavaScript">
+  //********************FUNCION acceptNUM SOLO ACEPTA NUMEROS*********************
+  var nav4 = window.Event ? true : false;
+  function acceptNum(evt)
+  {
+    // NOTE: Backspace = 8, Enter = 13, '0' = 48, '9' = 57
+    var key = nav4 ? evt.which : evt.keyCode;
+    return (key <= 13 || (key >= 48 && key <= 57));
+  }
+  //************************** FIN FUNCION acceptNUM *****************************
+</script>
+
+
+
+
+
+<!-- saved from url=(0080)http://argob.github.io/poncho/plantillas/headers-y-footers/header-footer-v1.html -->
+<!--<![endif]-->
+
+
+
+  
+  <link href="./cons_valuacion_files/font-awesome.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./cons_valuacion_files/_css">
+  <link rel="stylesheet" href="./cons_valuacion_files/_bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+  <link rel="stylesheet" href="./cons_valuacion_files/_font-awesome.min.css">
+  <!-- <link rel="stylesheet" href="/css/poncho.min.css"> -->
+  <link rel="stylesheet" href="./cons_valuacion_files/icono-arg.css">
+  <!-- <link rel="stylesheet" href="/css/argentina.css"> -->
+  <link rel="stylesheet" href="./cons_valuacion_files/css2.css">
+
+
+<style>
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_search/css/search.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_webform/css/custom-chosen.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/modules/field/theme/field.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/field_hidden/field_hidden.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/modules/node/node.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/user_prune/css/user_prune.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/views/css/views.css?s9u1ed");
+</style>
+<style>
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/ctools/css/ctools.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/css/galeria.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/panels/css/panels.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/rate/rate.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_campana_gubernamental/css/argentinagobar_campana_gubernamental.css?s9u1ed");
+</style>
+<style>
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/css/bootstrap.min.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/icono-arg.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/poncho.min.css?s9u1ed");
+@import url("https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/argentina.css?s9u1ed");
+</style>
+
+  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!--[if lt IE 9]>
+      <script src="http://argob.github.io/poncho/js/html5shiv.js"></script>
+      <script src="http://argob.github.io/poncho/js/respond.min.js"></script>
+  <![endif]-->
+  <script src="./cons_valuacion_files/jquery-2.1.4.min.js.descarga"></script>
+  <script src="./cons_valuacion_files/jquery.min.js.descarga"></script>
+  <script src="./cons_valuacion_files/_bootstrap.min.js.descarga" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+</head>
+
+  
+
+
+
+<body>
+
+
+  <!-- <div class="region region-page-top" style="background-color: #3E5A7E;">
+      <section id="campaign" role="dialog" aria-labelledby="campaign01" aria-describedby="campaign02" style="padding:0px">
+          <a href="https://www.argentina.gob.ar/economia/energia/eficiencia-energetica/cuidemos-la-energia" title="Enlace a Campaña Nacional" id="js-titulo">
+              <div class="container-fluid> bg-info">
+                  <header class="sr-only">
+                    <h1 id="campaign01">Campañas Nacionales</h1>
+                  </header>
+                  <div class="container">
+                      <h2 id="campaign02" class="tituloContainerCam">
+                        <strong>
+                        Cuidar la energía es cuidar tu bolsillo
+                        </strong> <span class="c_bajada"></span>
+                      </h2>
+                  </div>
+              </div>
+          </a>
+      </section>
+  </div> -->
+
+
+<header>
+    <nav class="navbar navbar-top navbar-default border-bottom-amarillo">
+        <div class="container" style="border-bottom: 1px amarillo;">
+            
+                  <div class="navbar-header">
+                      <a class="navbar-brand" href="https://www.argentina.gob.ar/" id="navbar-brand" aria-label="Argentina.gob.ar Presidencia de la Nación">
+                          <img src="./cons_valuacion_files/logo_argentina-azul.svg" alt="Argentina.gob.ar" height="50" width="254">
+                      </a>
+                      <a class="btn btn-mi-argentina btn-login visible-xs" href="https://mi.argentina.gob.ar/" aria-label="Ingresar a Mi Argentina"><i class="icono-arg-mi-argentina fa-fw"></i></a>
+                      <a onclick="jQuery('.navbar.navbar-top').addClass('state-search');" class="btn btn-mi-argentina btn-login visible-xs" href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no#" aria-labelledby="edit-keys">
+                        <span class="fa fa-search fa-fw"></span></a>          
+                  </div>
+                  <div class="nav navbar-nav navbar-right hidden-xs">
+                    <a onclick="jQuery('.navbar.navbar-top').removeClass('state-search');" href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no#" class="btn btn-link btn-search-reset visible-xs">
+                      <div class="fa fa-times"></div>
+                    </a>
+                      <div id="cd-login">
+                        <a href="https://mi.argentina.gob.ar/" id="btn-mi-argentina" class="btn btn-primary hidden-xs" aria-label="Ingresar a Mi Argentina">Mi Argentina</a>
+                      </div>
+                      <!-- <section id="block-argentinagobar-search-apache-solr-search-navbar" class="block block-argentinagobar-search clearfix"> -->
+
+                      <div class="pull-left">
+                          <form class="main-form" role="search" action="https://www.dnrpa.gov.ar/buscar" method="post" id="apachesolr-search-custom-page-search-form" accept-charset="UTF-8">
+                              <div>
+                                  <input type="hidden" name="form_build_id" value="form-cC8l3YQMFCjvtRfis3GnExzADLFcOqF9Pp-MUTv4rno">
+                                  <input type="hidden" name="form_id" value="apachesolr_search_custom_page_search_form">
+                                  <div style="display:none;">
+                                      <div class="form-item form-item-tarro-de-miel form-type-textfield form-group">
+                                        <label class="control-label" for="edit-tarro-de-miel">Dejar en blanco</label>
+                                        <input class="form-control form-text" type="text" id="edit-tarro-de-miel" name="tarro_de_miel" size="60" maxlength="128">
+                                      </div>
+                                  </div>
+
+                                  <div class="input-group">
+                                      <label class="sr-only" for="edit-keys">Buscar en el sitio</label>
+                                      <input placeholder="Buscar trámites, servicios o áreas" id="edit-keys" class="input-search form-control form-text" aria-label="Buscar trámites, servicios o áreas" type="text" name="keys" size="20" maxlength="255">
+                                      <span class="input-group-btn">
+                                      <button class="bg-white btn-search-reset btn btn-default form-submit" aria-labelledby="edit-keys" aria-label="Buscar" type="submit" id="edit-submit" name="op" value="&lt;i class=&quot;fa fa-search text-primary&quot;&gt;&lt;/i&gt;"><i class="fa fa-search text-primary"></i></button>
+                                      </span>
+                                  </div>
+                              </div>
+                          </form>
+                      </div>
+
+                  </div>
+
+        </div>
+
+    </nav>
+</header>
+
+
+
+<!-- <main role="main"> <a id="main-content"></a> -->
+
+    <div class="region region-content">
+      <div id="block-system-main" class="block block-system clearfix">
+        <div class="panel-pane pane-imagen-destacada">
+          <div class="pane-content">
+
+            <section class="jumbotron" style="background-image:url(../imagenes/imagen_encabezado__0.jpg?itok=_DXNU8kY);">
+              <div class="jumbotron_bar">
+
+                <div class="container">
+                  <div class="row">
+                    <div class="col-md-12">
+
+                            <ul class="list-inline pull-right">
+        <li class="first expanded dropdown">
+          <a href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no" data-target="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Consultas</a>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/aranceles2.php">Aranceles</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/boletines_estadisticos2.php">Boletines Estadísticos</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/chabitualistas2.php?DATOSCONC=true">Comerciantes Habitualistas</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/desarmaderos2.php">Desarmaderos</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/subasta-compact2.php">Subasta/Compactación</a>
+              </li>
+              <li class="last leaf"><!-- https://www.dnrpa.gov.ar/nuevodigesto/    /Digesto2022/digesto.php?Portada=true -->
+                <a href="https://www.dnrpa.gov.ar/nuevodigesto/" target="_blank"> Digesto web </a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/Digesto-Prenda/digesto-prenda.php?Portada=true"> Digesto - PRENDARIO </a>
+              </li>
+			  <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/registros_seccionales/consulta_disponibilidad_chapas.php">Disponibilidad de Chapas</a>
+              </li>			  
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/mandatarios2.php?NORMATIVA2=true">Mandatarios</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/pverificadoras2.php">Plantas Verificadoras</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/radicacion2.php">Radicación por Patentes</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/guia_calles/radicacionPorDomicilio.php">Radicación por Domicilio</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/seccionales2.php?registro=true">Registros Seccionales</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/regimenj2.php">Régimen Jurídico</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/valuaciones2.php">Valuaciones</a>
+              </li>
+            </ul>
+        </li>
+        <li class="first expanded dropdown">
+          <a href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no" data-target="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Trámites</a>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/acceso_bd2.php">Acceso a Base de Datos</a>
+              </li>                         
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/rentas/convenios_rentas.php">Convenios con Rentas Provinciales</a>
+              </li>  
+			  <!--			  
+              <li class="last leaf">
+                <a href="/portal_dnrpa/cedula_azul2.php">C&eacute;dula Azul</a>
+              </li> 
+			
+              <li class="last leaf">
+                <a href="/portal_dnrpa/fabricantes2.php">Fabricantes-Normativa Vigente</a>
+              </li> 
+			  -->			  
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/form-libres2.php">Formularios para Descargar</a>
+              </li>                         
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/guiatramites2.php">Guía de Trámites</a>
+              </li>                         
+              <li class="last leaf">
+                <a href="https://www2.jus.gov.ar/site">Trámites online</a>
+              </li>                         
+              <li class="last leaf">
+                <a href="https://www2.jus.gov.ar/site">Estado de su Trámite</a>
+              </li>
+            </ul>
+        </li>
+        <li class="first expanded dropdown">
+          <a href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no" data-target="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Acceso Restringido</a>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/fabr_import2.php?CertNac=true">Certificados Nacionales</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/preLogin.php?opcion=comhab">Com Habitualistas - Okm consultas</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/preLogin.php?opcion=desarmadero">Desarmaderos</a>
+              </li>
+              <li class="last leaf">
+				<a href="https://www.dnrpa.gov.ar/portal_dnrpa/preLogin.php?opcion=rentas">Descarga Archivos Rentas</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://sistemas.dnrpa.gov.ar/include/portal_dnrpa/preLogin?opcion=rentas&amp;m=dnrpa">Consulta Depósitos Rentas</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/preLogin?opcion=documentos_circularizados">Documentación Circularizada</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.aplicaciones.dnrpa.gov.ar:4444/CursosEmpleadosRRSS" target="_blank">Entidades Capacitadoras</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/envio_arch2.php?FabricantesAutos=true">Envio de Archivos</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/fabr_import2.php">Fabricantes e Importadores</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/preLogin?opcion=georreferenciacion">Georreferenciación</a>
+              </li>
+            </ul>
+        </li>
+        <li class="first expanded dropdown">
+          <a href="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php?historial=no" data-target="#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Dependencias</a>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/agentesdn2.php?consultas=true">Agentes Dirección Nacional</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/asociaciones_profesionales2.php">Asociaciones Profesionales</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/colegios_notariales2.php">Colegios Notariales</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/ada.php">Dep. Certificados de Fabricación e Importación</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/ministerio_trabajo2.php">Ministerio de Trabajo</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/orgseg2.php">Organismos de Seguridad</a>
+              </li>
+              <li class="last leaf">
+                <a href="https://www.dnrpa.gov.ar/portal_dnrpa/rrss2.php">Registros Seccionales</a>
+              </li>
+            </ul>
+        </li>
+        <li class="last leaf">
+          <a href="https://www.dnrpa.gov.ar/concursos_publicos/rrss-concursos.php">
+          Concursos</a>
+        </li>
+        <li class="last leaf">
+          <a href="https://www.dnrpa.gov.ar/portal_dnrpa/Institucional.php">
+          Institucional</a>
+        </li>
+      </ul>
+                      <ol class="breadcrumb">
+                        <!-- <li><a href="/">Inicio</a></li> -->
+                        <li><a href="https://www.argentina.gob.ar/justicia">D.N.R.P.A. y C.P.                        </a></li>
+                        <li class="active"><a href="https://www.dnrpa.gov.ar/">Tabla de Valuaciónes</a>
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="jumbotron_body" style="height: 200px;">
+                                  
+                <div class="container">
+                  <div class="row">
+          <div class="col-xs-12 col-md-8 col-md-offset-2 text-center ">
+                              <br><br>
+
+                    </div>          
+                    <div class="col-xs-12 col-md-8 col-md-offset-2 text-center">
+                      <h1>Registros de la Propiedad Automotor</h1>
+                      
+                                 
+          </div>
+          
+          <div class="col-xs-12 col-md-8 col-md-offset-2 text-center">
+                              
+
+                    </div>
+          <div class="col-xs-12 col-md-8 col-md-offset-2 text-justify">
+                              
+
+                    </div>  
+          <div class="col-xs-12 col-md-8 col-md-offset-2 text-center">
+                                                  </div>          
+                  </div>
+                </div>
+              </div>
+              <div class="overlay"></div>
+            </section>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  
+
+
+    <div class="page-container container">
+
+      <section>
+
+          <article class="container content_format">
+              <div class="col-md-8 col-md-offset-2">
+                <div class="panel-pane pane-titulo">
+                  <div class="pane-content">
+                    <h1 class="activities-sidbar">Tabla de Valuación de Automotores y Motovehículos</h1>
+                  </div>
+                </div>
+
+
+                <div class="panel-pane pane-entity-field pane-node-body">
+                  <div class="pane-content">
+                    <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+                      <div class="field-items">
+                        <div class="field-item even" property="content:encoded">
+
+
+
+   
+
+  <script language="JavaScript" src="./cons_valuacion_files/LibFunciones.js.descarga"></script>
+
+  <script language="JavaScript" src="./cons_valuacion_files/LibValidaciones.js.descarga"></script>
+
+  <script type="text/javascript" language="Javascript">
+
+  	function recarga_pagina(pagina, hist)
+
+  	{
+
+      if (hist == '')
+
+      {
+
+        document.me.action = pagina;
+
+      }
+
+      else
+
+      {
+
+        document.me.action = pagina+"?historial="+hist;
+
+      }
+
+  		document.me.submit ();
+
+  	}
+
+  </script>
+
+
+
+  <form name="me" method="POST" action="https://www.dnrpa.gov.ar/valuacion/cons_valuacion.php">
+
+  
+
+
+<table align="center">
+<tbody><tr><td>
+
+  <input type="hidden" name="fecha_ingresada" value="2026-11-02">
+
+  
+
+    <!--<h3>Tabla de Valuaci&oacute;n de Automotores </h3>-->
+
+</td>
+</tr></tbody></table>
+
+
+
+<table align="center">
+<tbody><tr><td>
+    <!--
+      <div class="right">
+
+         <a href="javascript:history.back()">[ volver ]</a>
+
+      </div>
+-->
+      <br>
+
+   
+        <input type="hidden" name="d_modelo" value="amarok">
+
+      <b>* Disposición DN 160/2026 - Fecha de Vigencia-&gt;01-11-2026 *</b><br><br><br>
+			<div>
+						<table border="1" width="600px">
+						<tbody><tr>
+						<td width="20%">&nbsp;Vehículo&nbsp;</td>
+						<td>
+						<b>&nbsp;AUTOMOTOR&nbsp;</b>						</td>
+						</tr>
+						<tr>
+						<td>&nbsp;Origen&nbsp;</td>
+						<td>
+						<b>&nbsp;NACIONAL&nbsp;</b>						</td>
+						</tr>
+						<tr><td>&nbsp;Fábrica&nbsp;</td>
+						<td>
+						<b>&nbsp;034 - VOLKSWAGEN ARGENTINA S.A.</b>						</td>
+						</tr>							
+						<tr>
+						<td>&nbsp;Marca&nbsp;</td>
+						<td>
+						<b>&nbsp;053 - VOLKSWAGEN&nbsp;</b>						</td>
+						</tr>
+						<tr>
+						<td>&nbsp;Modelo&nbsp;</td>
+						<td>
+						<b>&nbsp;8D  - AMAROK DC V6 EXTREME 3.0L 258 CV TDI 4X4 AT&nbsp;</b>						</td>
+						</tr>
+						<tr>
+						<td>&nbsp;Tipo&nbsp;</td>
+						<td>
+						<b>&nbsp;20 - PICK-UP&nbsp;</b>						</td>
+						</tr>
+						
+						</tbody></table>
+				
+			<br>
+			
+
+		
+
+			<table border="1" width="600px">		
+					  <tbody><tr>  
+						<td width="20%" align="center">&nbsp;Año&nbsp;</td>     
+						<td align="center">&nbsp;Valuación&nbsp;</td>              
+					  </tr>				
+			
+
+							 <tr>
+
+							  
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;2024&nbsp;</b>
+
+							   </td>
+
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;$ 61.963.600 &nbsp;</b>
+
+							   </td>                       
+
+							 </tr>
+
+					   
+							 <tr>
+
+							  
+							   <td bgcolor="#FFFFFF" align="center">
+
+								  <b>&nbsp;2023&nbsp;</b>
+
+							   </td>
+
+							   <td bgcolor="#FFFFFF" align="center">
+
+								  <b>&nbsp;$ 59.012.900 &nbsp;</b>
+
+							   </td>                       
+
+							 </tr>
+
+					   
+							 <tr>
+
+							  
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;2022&nbsp;</b>
+
+							   </td>
+
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;$ 56.062.300 &nbsp;</b>
+
+							   </td>                       
+
+							 </tr>
+
+					   
+							 <tr>
+
+							  
+							   <td bgcolor="#FFFFFF" align="center">
+
+								  <b>&nbsp;2021&nbsp;</b>
+
+							   </td>
+
+							   <td bgcolor="#FFFFFF" align="center">
+
+								  <b>&nbsp;$ 53.259.200 &nbsp;</b>
+
+							   </td>                       
+
+							 </tr>
+
+					   
+							 <tr>
+
+							  
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;2020&nbsp;</b>
+
+							   </td>
+
+							   <td bgcolor="#DEDEDE" align="center">
+
+								  <b>&nbsp;$ 50.596.200 &nbsp;</b>
+
+							   </td>                       
+
+							 </tr>
+
+					   
+					</tbody></table>
+					</div>
+					<br>
+
+          
+            <br><br>
+
+            Para descargar la tabla de valuación debe seguir los siguientes pasos:
+			
+		<br><br>
+
+
+
+                 - Seleccionar la imagen con el boton derecho del mouse<br>
+
+
+
+                  - Pulsar Guardar destino como...<br>
+
+
+                  - Seleccionar el directorio destino<br><br>
+
+
+      
+          
+
+          
+      	
+          <a target="_blank" href="https://www.dnrpa.gov.ar/valuacion/informacion/01-11-2026.pdf">
+
+            <img src="./cons_valuacion_files/carp_car.gif" align="middle" border="0">
+
+            Bajar Pdf
+
+          </a>
+
+          <input type="hidden" name="origen" value="">
+
+          <input type="hidden" name="tipo_cons" value="2">
+
+      
+
+
+  <br>
+
+    
+         <center>
+
+         <hr width="800" size="2">
+
+        
+
+         
+            <input type="button" name="boton" value="Inicio" onclick="return recarga_pagina('cons_valuacion.php', '');">
+
+          
+           </center>         
+
+             
+
+    <input type="hidden" name="operacion" value="">    
+
+    <input type="hidden" name="historial" value="">    
+
+    <input type="hidden" name="primera_vez" value="NO">
+
+  
+
+</td>
+</tr></tbody></table>
+
+
+
+                        </form></div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+  </article></section></div>
+
+
+
+  
+
+  <div class="container-fluid border-top-amarillo">
+    <div class="row sub-footer">
+      <div class="container">
+        <div class="col-sm-6 m-y-1 p-x-0">
+                        <!-- <p class="text-muted small m-b-2">
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noreferrer">Los contenidos de Argentina.gob.ar están licenciados bajo Creative Commons Atribución 4.0 Internacional</a>            </p> -->
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+</body></html>

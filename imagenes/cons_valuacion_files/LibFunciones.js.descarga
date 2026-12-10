@@ -1,0 +1,304 @@
+var   message          = "Dirección Nacional del Registro de la Propiedad del Automotor y Créditos Prendarios^" +
+                "I N T R A N E T^" +
+                "^";
+
+var   message_internet = "Dirección Nacional del Registro de la Propiedad del Automotor y Créditos Prendarios^" +
+                "I N T E R N E T^" +
+                "^";
+
+var scrollSpeed = 100;
+var lineDelay   = 3000;
+var  txt         = "";
+
+
+function scrollText(pos) {
+    if (message.charAt(pos) != '^') {
+      txt    = txt + message.charAt(pos);
+      window.status = txt;
+      pauze  = scrollSpeed;
+    }
+    else {
+      pauze = lineDelay;
+      txt   = "";
+      if (pos == message.length-1) pos = -1;
+    }
+    pos++;
+    cmd = "scrollText("+pos+")";
+    setTimeout(cmd,pauze);
+}
+
+
+function scrollText2(msg,pos) {
+
+
+    if (msg.charAt(pos) != '^') {
+       txt    = txt + msg.charAt(pos);
+       window.status = txt;
+       pauze  = scrollSpeed;
+       }
+    else {
+       pauze = lineDelay;
+       txt   = "";
+       if (pos == msg.length-1) pos = -1;
+       }
+    pos++;
+    cmd = "scrollText2('" + msg + "'," + pos +");";
+    setTimeout(cmd,pauze);
+}
+
+/*------------------------------------------------------------------------------------------
+ scroll: Muestra de derecha a izquierda un mensaje en la barra de estado
+ Recibe : texto : texto a mostrar
+ Ult. mod: 03/05/2002
+-------------------------------------------- ---------------------------------------------*/
+    var texto2 = "";
+     function scroll(texto) {
+      texto2 = texto2 + texto.charAt(0);
+      texto=texto.substring(1,texto.length);
+      window.status = texto;
+      if (texto.length==0)
+       {texto=texto2;texto2 = "";}
+      cmd = "scroll('" + texto +"');";
+      setTimeout(cmd,150);
+      }
+
+
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+function scrollit_r2l(seed)
+{
+ var m1="Facilmente puedes colocar un mensaje en tus paginas";
+ var m2="                                Hasta pronto !!!!!!!";
+ var m3="";
+ var msg=m1+m2+m3;
+ var out=" ";
+ var c=1;
+ if (seed > 100)
+ {
+  seed--;
+  var cmd="scrollit_r2l(" + seed + ")";
+  timerTwo=window.setTimeout(cmd,100);
+ }
+ else if (seed <= 100 && seed > 0)
+ {
+  for (c=0 ; c < seed ; c++)
+  {
+   out+=" ";
+  }
+  out+=msg;
+  seed--;
+  var cmd="scrollit_r2l(" + seed + ")";
+  window.status=out;
+  timerTwo=window.setTimeout(cmd,100);
+ }
+else if (seed <= 0)
+ {
+ if (-seed < msg.length)
+ {
+  out+=msg.substring(-seed,msg.length);
+  seed--;
+  var cmd="scrollit_r2l(" + seed + ")";
+  window.status=out;
+  timerTwo=window.setTimeout(cmd,100);
+  }
+ else
+ {
+ window.status=" ";
+ timerTwo=window.setTimeout("scrollit_r2l(100)",75);
+ }
+ }
+}
+
+
+
+
+function fechadeldia(retorna_valor){
+var now = new Date()
+var dia = now.getDay()
+var mes = now.getMonth()
+var fecha
+
+
+
+//El día de la semana
+if(dia==0){
+ fecha="Domingo, ";
+}else if(dia==1){
+ fecha="Lunes, ";
+}else if(dia==2){
+ fecha="Martes, ";
+}else if(dia==3){
+ fecha="Miércoles, ";
+}else if(dia==4){
+ fecha="Jueves, ";
+}else if(dia==5){
+ fecha="Viernes, ";
+}else{
+ fecha="Sábado, ";
+}
+
+fecha = fecha + now.getDate() + " de "
+//El nombre del mes
+if(mes==0){
+ fecha=fecha + "Enero"
+}else if(mes==1){
+ fecha=fecha + "Febrero"
+}else if(mes==2){
+ fecha=fecha + "Marzo"
+}else if(mes==3){
+ fecha=fecha + "Abril"
+}else if(mes==4){
+ fecha=fecha + "Mayo"
+}else if(mes==5){
+ fecha=fecha + "Junio"
+}else if(mes==6){
+ fecha=fecha + "Julio"
+}else if(mes==7){
+ fecha=fecha + "Agosto"
+}else if(mes==8){
+ fecha=fecha + "Septiembre"
+}else if(mes==9){
+ fecha=fecha + "Octubre"
+}else if(mes==10){
+ fecha=fecha + "Noviembre"
+}else{
+ fecha=fecha + "Diciembre"
+}
+
+var anio;
+anio = now.getFullYear();
+
+fecha = fecha + " del " + anio;
+
+if (retorna_valor)
+   return fecha;
+else{
+   document.write(fecha);
+   return true
+   }
+
+}
+
+
+// definicion de variables de la funcion buscar_posicion
+var digitos=10 //cantidad de digitos buscados
+var puntero=0
+var buffer=new Array(digitos) //declaración del array Buffer
+var cadena=""
+
+
+
+function buscar_posicion(obj,objfoco){
+   var letra = String.fromCharCode(event.keyCode);
+   //var letra = 'A';
+
+
+   //TeclaPulsada();
+
+   //alert ('letra=' + letra);
+   //alert ('cod=' + event.keyCode);
+   //letra = letra.fromCharCode(event.keyCode);
+   //alert ('letra2=' + letra);
+   //alert ('cod2=' + event.keyCode);
+
+
+   if(puntero >= digitos){
+       cadena="";
+       puntero=0;
+    }
+   //si se presiona la tecla ENTER, borro el array de teclas presionadas y salto a otro objeto...
+   if (event.keyCode == 13){
+       borrar_buffer();
+       if(objfoco!=0) objfoco.focus(); //evita foco a otro objeto si objfoco=0
+    }
+   //sino busco la cadena tipeada dentro del combo...
+   else{
+       buffer[puntero]=letra;
+       //guardo en la posicion puntero la letra tipeada
+       cadena=cadena+buffer[puntero]; //armo una cadena con los datos que van ingresando al array
+       puntero++;
+
+       //barro todas las opciones que contiene el combo y las comparo la cadena...
+       for (var opcombo=0;opcombo < obj.length;opcombo++){
+          if(obj[opcombo].text.substr(0,puntero).toLowerCase()==cadena.toLowerCase()){
+            obj.selectedIndex=opcombo;
+            encontro=true;
+            break;
+            
+          }
+       }
+       
+       
+    }
+   event.returnValue = false; //invalida la acción de pulsado de tecla para evitar busqueda del primer caracter
+}
+
+function borrar_buffer(){
+   //inicializa la cadena buscada
+    cadena="";
+    puntero=0;
+}
+
+function salta_campo(campo,wfoco){
+  if (campo.value.length==campo.size){
+     wfoco.focus();
+     return true;}
+  else return false;    
+  }
+
+
+function imprimirSelec(nombre)
+{
+ var ficha = document.getElementById(nombre);
+ var ventimp = window.open();
+       ventimp.document.write(ficha.innerHTML);
+       ventimp.document.close();
+       ventimp.print();
+ var imprime = window.open("","","top=250,left=300,width=200,height=5"); // Abro una nueva ventana para detener por un momento el cierre de la ventana de impresión. (Mandrake 9 - Mozilla)
+       imprime.document.write("Imprimiendo ...");
+       imprime.document.close();
+       imprime.close();
+ var i = 0;
+      while (i < 1000000)
+      {i++;}
+      ventimp.close();
+}
+
+function guardarPagina(nombre)
+{
+     alert('Guarde con extension .xls o .htm para poder abrirlo con Excel');
+    
+	 var winOptions = 'status=no,toolbar=no,resizable=no,location=no,menubar=no, scrollbars=yes,right=0,top=0,fullscreen=yes';  
+
+
+    var ficha = document.getElementById(nombre);
+    
+	
+    var ventana = window.open("","",winOptions);
+   	ventana.document.write(ficha.innerHTML);
+	ventana.document.execCommand('SaveAs', null, 'listado.htm' );   
+	ventana.close();
+   
+}

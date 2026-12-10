@@ -1,0 +1,8 @@
+[
+  { "id": "remera-kitsune", "nombre": "Remera Kitsune", "categoria": "Remeras", "precio": 18500, "imagen": "./imagenes/remera_1.jfif", "alt": "remera kitsune" },
+  { "id": "buzo-ronin", "nombre": "Buzo Rōnin", "categoria": "Buzos", "precio": 42000, "imagen": "./imagenes/buzo_1.jfif", "alt": "buzo ronin" },
+  { "id": "gorra-tsuki", "nombre": "Gorra Tsuki", "categoria": "Accesorios", "precio": 12900, "imagen": "./imagenes/gorra_1.png", "alt": "gorra tsuki" },
+  { "id": "campera-haori", "nombre": "Campera Haori", "categoria": "Buzos", "precio": 55000, "imagen": "./imagenes/campera_1.jfif", "alt": "campera haori" },
+  { "id": "monedero-gibli", "nombre": "monedero gibli", "categoria": "Accesorios", "precio": 9800, "imagen": "./imagenes/monedero_1.jfif", "alt": "monedero gibli" },
+  { "id": "remera-kumo", "nombre": "Remera Kumo", "categoria": "Remeras", "precio": 18500, "imagen": "./imagenes/remera_2.jfif", "alt": "remera kumo" }
+]
