@@ -621,10 +621,45 @@ footer {
     background-color: var(--sello);
     border-color: var(--sello);
 }
+.carrito-flotante {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 5.25rem;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    color: var(--oro-claro);
+    background-color: var(--indigo-profundo);
+    border: 1px solid var(--oro);
+    border-radius: 50%;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.carrito-flotante:hover,
+.carrito-flotante:focus-visible {
+    color: var(--washi);
+    background-color: var(--sello);
+    border-color: var(--sello);
+}
+
+.carrito-flotante .contador {
+    position: absolute;
+    top: -0.4rem;
+    right: -0.4rem;
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .carrito-flotante {
+        right: 1rem;
+        bottom: 4.5rem;
+    }
+}
 
 [hidden] { display: none !important; }
 
-/* contador en el menú */
 .contador {
     display: inline-block;
     min-width: 1.3rem;

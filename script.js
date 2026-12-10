@@ -59,12 +59,11 @@ function vaciar() {
 }
 
 function render() {
-  const contador = document.getElementById("contador-carrito");
-  if (contador) {
     const n = unidades();
-    contador.textContent = n;
-    contador.hidden = n === 0;
-  }
+document.querySelectorAll(".contador").forEach(c => {
+  c.textContent = n;
+  c.hidden = n === 0;
+});
 
   const lista = document.getElementById("lista-carrito");
   if (!lista) return;
